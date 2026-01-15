@@ -45,7 +45,7 @@
 .NOTES
     File Name      : PulseKeeper.ps1
     Prerequisite   : PowerShell 5.1 or later (Pre-installed on Windows 10/11)
-    License        : MIT
+    License        : GPLv3
 #>
 
 param(

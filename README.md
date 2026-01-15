@@ -1,5 +1,7 @@
 # PulseKeeper
 
+**English** | [正體中文](README.zh-TW.md) | [日本語](README.ja.md)
+
 A lightweight PowerShell utility designed to maintain Windows session activity. PulseKeeper prevents system sleep and keeps communication applications (Microsoft Teams, Slack, Skype) from marking your status as "Away" or "Idle".
 
 Unlike basic mouse movers, PulseKeeper combines Windows API calls with randomized input simulation for effective and unobtrusive operation.
@@ -237,7 +239,7 @@ System power management restored.
 
 ## License
 
-This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
+This project is licensed under the GNU General Public License v3.0. See [LICENSE](LICENSE) for details.
 
 ## Contributing
 
